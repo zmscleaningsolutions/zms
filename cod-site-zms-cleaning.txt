@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <!-- Optimizează afișarea pe ecranele mici ale telefoanelor -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZMS Cleaning Solutions | Servicii Premium de Curățenie</title>
+    
+    <!-- Fonturi moderne Google -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    
+    <!-- Librărie pentru animații la scroll -->
+    <link href="https://unpkg.com" rel="stylesheet">
+    
+    <!-- Legătura către fișierul CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. BANNER OFERTA LUNII -->
+    <div class="promo-banner">
+        <!-- MODIFICĂ AICI: Textul ofertei lunii -->
+        <p>✨ <strong>OFERTA LUNII:</strong> Evaluare gratuită la locație și pachet de bun venit personalizat la primul contract semnat! ✨</p>
+    </div>
+
+    <!-- 2. MENIU NAVIGARE -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <!-- MODIFICĂ AICI: Numele fișierului logo-ului tău (ex: logo-zms.png) -->
+            <a href="#" class="logo">
+                <img src="logo-zms.png" alt="ZMS Cleaning Solutions" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <span class="logo-fallback" style="display:none;">ZMS <span>CLEANING SOLUTIONS</span></span>
+            </a>
+            <nav class="nav-links">
+                <a href="#servicii">Servicii</a>
+                <a href="#despre">De ce ZMS</a>
+                <a href="#oferta" class="btn-nav">Cere Ofertă</a>
+            </nav>
+        </div>
+    </header>
+    <!-- 3. SECȚIUNEA PRINCIPALĂ (Hero + Formular) -->
+    <section class="hero" id="oferta">
+        <div class="hero-overlay"></div>
+        <div class="container hero-grid">
+            
+            <!-- Text stânga -->
+            <div class="hero-text" data-aos="fade-right" data-aos-duration="1000">
+                <span class="badge">Standarde Noi în Curățenie</span>
+                <h1>Redefinim curățenia. <br><span class="gradient-text">Tu te bucuri de timp.</span></h1>
+                <p>La <strong>ZMS Cleaning Solutions</strong>, nu facem doar curățenie – creăm spații în care respiri ușurat, lucrezi cu spor și trăiești fără griji. Discreție, echipamente de ultimă generație și o echipă care tratează fiecare metru pătrat cu respect.</p>
+                <div class="hero-features">
+                    <span>✓ Personal verificat</span>
+                    <span>✓ Soluții eco-friendly</span>
+                    <span>✓ Punctualitate garantată</span>
+                </div>
+            </div>
+
+            <!-- Formular dreapta -->
+            <div class="form-card" data-aos="fade-left" data-aos-duration="1000">
+                <h3>Solicită o evaluare rapidă</h3>
+                <p class="form-sub">Completează detaliile și te contactăm în cel mai scurt timp.</p>
+                
+                <!-- MODIFICĂ AICI: Pune adresa ta reală de email în locul lui 'emailul.tau@domeniu.ro' -->
+                <form action="https://formsubmit.co" method="POST">
+                    <input type="hidden" name="_subject" value="Cerere nouă de ofertă - ZMS Cleaning!">
+                    <input type="hidden" name="_captcha" value="false">
+                    
+                    <div class="input-group">
+                        <input type="text" name="Nume_Complet" placeholder="Nume și Prenume *" required>
+                    </div>
+
+                    <div class="input-row">
+                        <div class="input-group">
+                            <input type="tel" name="Telefon" placeholder="Număr de Telefon *" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="text" name="Firma_Optional" placeholder="Nume Firmă (opțional)">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="text" name="Adresa_Zona" placeholder="Oraș / Zonă / Adresă aproximativă *" required>
+                    </div>
+
+                    <div class="input-row">
+                        <div class="input-group">
+                            <select name="Serviciu_Dorit" required>
+                                <option value="" disabled selected>Alege Serviciul *</option>
+                                <option value="ZMS Residential">ZMS Residential (Locuințe)</option>
+                                <option value="ZMS Commercial">ZMS Commercial (B2B / Birouri)</option>
+                                <option value="ZMS Post-Construction">ZMS Post-Construction</option>
+                                <option value="ZMS Gardening">ZMS Gardening (PF & B2B)</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <input type="text" name="Suprafata_mp" placeholder="Suprafață aprox. (mp) *" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <select name="Frecventa" required>
+                            <option value="" disabled selected>Frecvența dorită *</option>
+                            <option value="O singura data">O singură intervenție</option>
+                            <option value="Saptamanal">Săptămânal</option>
+                            <option value="De 2 ori pe saptamana">De 2 ori pe săptămână</option>
+                            <option value="Lunar">Lunar / Abonament</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <textarea name="Detalii_Suplimentare" rows="2" placeholder="Alte detalii (ex: tipul spațiului, urgență)..."></textarea>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="gdpr" required>
+                        <label for="gdpr">Sunt de acord cu prelucrarea datelor conform <a href="#legal" onclick="openModal('gdprModal')">Politicii GDPR</a>.</label>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Trimite Cererea Acum →</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+    <!-- 4. CELE 4 SERVICII ZMS -->
+    <section class="services" id="servicii">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="badge">Diviziile Noastre</span>
+                <h2>Patru direcții. Aceeași obsesie pentru perfecțiune.</h2>
+                <p>Indiferent de natura spațiului tău, avem o divizie dedicată care înțelege exact provocările și nevoile specifice ale proiectului tău.</p>
+            </div>
+
+            <div class="services-grid">
+                
+                <!-- SERVICIUL 1: ZMS RESIDENTIAL -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <!-- MODIFICĂ AICI: Link poză Residential -->
+                    <div class="service-img" style="background-image: url('https://unsplash.com');">
+                        <span class="service-tag">Pentru Acasă</span>
+                    </div>
+                    <div class="service-body">
+                        <h3>ZMS RESIDENTIAL</h3>
+                        <p>Casa ta este locul unde îți încarci bateriile, nu locul unde ar trebui să îți petreci weekendul muncind. <strong>ZMS Residential</strong> înseamnă liniștea de a păși într-un cămin impecabil, aerisit și primitor. Ne ocupăm cu grijă și discreție de atmosfera casei tale, oferindu-ți libertatea de a te bucura de familie, pasiuni și relaxare, în timp ce noi păstrăm armonia fiecărei încăperi.</p>
+                        <a href="#oferta" class="service-link">Solicită detalii pentru locuința ta →</a>
+                    </div>
+                </div>
+
+                <!-- SERVICIUL 2: ZMS COMMERCIAL -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <!-- MODIFICĂ AICI: Link poză Commercial -->
+                    <div class="service-img" style="background-image: url('https://unsplash.com');">
+                        <span class="service-tag">Soluții B2B</span>
+                    </div>
+                    <div class="service-body">
+                        <h3>ZMS COMMERCIAL</h3>
+                        <p>Prima impresie a partenerilor tăi de afaceri și productivitatea echipei tale încep cu mediul în care activezi. <strong>ZMS Commercial</strong> este partenerul B2B care menține imaginea impecabilă a companiei tale. Fie că vorbim de birouri moderne, spații comerciale sau clinici, lucrăm flexibil, fără să îți întrerupem activitatea, garantând un mediu sănătos și reprezentativ zi de zi.</p>
+                        <a href="#oferta" class="service-link">Cere o propunere B2B →</a>
+                    </div>
+                </div>
+                <!-- SERVICIUL 3: ZMS POST-CONSTRUCTION -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <!-- MODIFICĂ AICI: Link poză Post-Construction -->
+                    <div class="service-img" style="background-image: url('https://unsplash.com');">
+                        <span class="service-tag">După Renovare</span>
+                    </div>
+                    <div class="service-body">
+                        <h3>ZMS POST-CONSTRUCTION</h3>
+                        <p>Ai terminat construcția sau renovarea, dar praful fin și urmele șantierului te împiedică să te bucuri de rezultat? <strong>ZMS Post-Construction</strong> face tranziția magică de la șantier la un spațiu gata de locuit sau inaugurat. Intervenim cu echipamente industriale și răbdare chirurgicală pentru a scoate la lumină adevărata frumusețe a finisajelor tale, fără a le deteriora.</p>
+                        <a href="#oferta" class="service-link">Programează o intervenție →</a>
+                    </div>
+                </div>
+
+                <!-- SERVICIUL 4: ZMS GARDENING -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <!-- MODIFICĂ AICI: Link poză Gardening -->
+                    <div class="service-img" style="background-image: url('https://unsplash.com');">
+                        <span class="service-tag">Rezidențial & B2B</span>
+                    </div>
+                    <div class="service-body">
+                        <h3>ZMS GARDENING</h3>
+                        <p>Exteriorul este cartea de vizită a oricărei proprietăți, fie că vorbim de curtea casei tale sau de spațiul verde al unui sediu de firmă. <strong>ZMS Gardening</strong> aduce prospețime, ordine și vitalitate naturii din jurul tău. Ne asigurăm că gazonul, plantele și aleile arată îngrijit în orice anotimp, transformând exteriorul într-o oază de relaxare sau într-un cadru corporate impecabil.</p>
+                        <a href="#oferta" class="service-link">Discută cu echipa Gardening →</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- 5. SECȚIUNE DE ÎNCREDERE -->
+    <section class="why-us" id="despre">
+        <div class="container why-grid" data-aos="zoom-in">
+            <div class="why-content">
+                <h2>De ce aleg clienții ZMS Cleaning Solutions?</h2>
+                <p>Nu suntem doar o echipă care vine cu soluții și lavete. Suntem o companie construită pe <strong>seriozitate, comunicare clară și respect față de proprietatea ta</strong>. Înțelegem că ne lași să intrăm în spațiul tău personal sau în inima afacerii tale, motiv pentru care tratăm fiecare colaborare pe termen lung cu maximă responsabilitate.</p>
+                <a href="#oferta" class="btn-primary">Începe o colaborare cu noi</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FOOTER & DATE LEGALE FIRMĂ -->
+    <footer class="footer" id="legal">
+        <div class="container footer-grid">
+            
+            <div class="footer-col">
+                <h4>ZMS CLEANING SOLUTIONS</h4>
+                <p>Partenerul tău de încredere pentru servicii integrate de curățenie rezidențială, comercială, post-constructor și îngrijire spații verzi.</p>
+            </div>
+
+            <!-- MODIFICĂ AICI: Datele reale ale firmei tale -->
+            <div class="footer-col">
+                <h4>DATE IDENTIFICARE FIRMĂ</h4>
+                <ul class="legal-list">
+                    <li><strong>Denumire:</strong> SC ZMS CLEANING SOLUTIONS SRL</li>
+                    <li><strong>CUI / CIF:</strong> RO12345678</li>
+                    <li><strong>Reg. Comerțului:</strong> J40/0000/2026</li>
+                    <li><strong>Sediu Social:</strong> Str. Exemplului Nr. 10, București / Ilfov</li>
+                    <li><strong>Telefon:</strong> 07XX XXX XXX</li>
+                    <li><strong>Email:</strong> contact@zmscleaning.ro</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>INFORMAȚII LEGALE</h4>
+                <ul class="legal-links">
+                    <li><a href="javascript:void(0)" onclick="openModal('tcModal')">Termeni și Condiții</a></li>
+                    <li><a href="javascript:void(0)" onclick="openModal('gdprModal')">Politica de Confidențialitate (GDPR)</a></li>
+                    <li><a href="https://anpc.ro" target="_blank" rel="noopener">ANPC - Protecția Consumatorilor</a></li>
+                    <li><a href="https://europa.eu" target="_blank" rel="noopener">Soluționarea Online a Litigiilor (SOL)</a></li>
+                </ul>
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ZMS Cleaning Solutions. Toate drepturile rezervate.</p>
+        </div>
+    </footer>
+    <!-- POP-UP TERMENI ȘI CONDIȚII -->
+    <div id="tcModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('tcModal')">&times;</span>
+            <h3>Termeni și Condiții</h3>
+            <!-- MODIFICĂ AICI: Numele firmei tale -->
+            <p><strong>1. Informații Generale:</strong> Prezentul site este administrat de <strong>SC ZMS CLEANING SOLUTIONS SRL</strong> (datele complete se regăsesc în subsolul paginii). Utilizarea site-ului și trimiterea unei cereri de ofertă implică acceptarea acestor termeni.</p>
+            <p><strong>2. Servicii și Ofertare:</strong> Informațiile prezentate pe site au caracter de prezentare. Oferta financiară finală se stabilește personalizat, în urma evaluării spațiului (fizic sau pe baza detaliilor furnizate de client) și se consemnează printr-un contract de prestări servicii sau deviz acceptat.</p>
+            <p><strong>3. Programări și Anulări:</strong> Orice reprogramare sau anulare a unei intervenții se comunică cu minimum 24 de ore înainte. Prestatorul își rezervă dreptul de a refuza intervențiile în spații care prezintă riscuri majore de siguranță necomunicate anterior.</p>
+            <p><strong>4. Proprietate Intelectuală:</strong> Întregul conținut al acestui site (logo ZMS Cleaning Solutions, texte, elemente grafice) este protejat de legea drepturilor de autor și nu poate fi copiat fără acordul scris al companiei.</p>
+        </div>
+    </div>
+
+    <!-- POP-UP POLITICA GDPR -->
+    <div id="gdprModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('gdprModal')">&times;</span>
+            <h3>Politica de Confidențialitate (GDPR)</h3>
+            <p><strong>1. Ce date colectăm:</strong> Prin intermediul formularului de contact colectăm datele pe care ni le furnizați voluntar: nume, număr de telefon, nume firmă, adresa/zona și detalii despre spațiu.</p>
+            <p><strong>2. Scopul colectării:</strong> Datele sunt folosite exclusiv pentru a vă contacta, a realiza o evaluare corectă și a vă transmite o ofertă personalizată de servicii, conform Regulamentului (UE) 2016/679 (GDPR).</p>
+            <p><strong>3. Drepturile dumneavoastră:</strong> Nu vindem și nu transmitem datele dumneavoastră către terți în scopuri de marketing. Aveți dreptul de acces, rectificare sau ștergere a datelor printr-o simplă solicitare la adresa noastră de email din subsolul paginii.</p>
+        </div>
+    </div>
+
+    <!-- SCRIPTURI PENTRU ANIMAȚII ȘI FERESTRE -->
+    <script src="https://unpkg.com"></script>
+    <script>
+        AOS.init({ once: true, offset: 80 });
+        function openModal(id) { document.getElementById(id).style.display = "block"; }
+        function closeModal(id) { document.getElementById(id).style.display = "none"; }
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>

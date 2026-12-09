@@ -1,0 +1,586 @@
+/* =========================================================
+   SETARI GENERALE & CULORI (Inspirate din logo-ul ZMS)
+   ========================================================= */
+:root {
+    --bg-dark: #0a0a0c;        /* Fundal principal negru */
+    --bg-card: #141418;        /* Fundal carduri */
+    --text-main: #f4f4f6;      /* Text alb-gri */
+    --text-muted: #a1a1aa;     /* Text secundar */
+    --accent-gold: #f5d076;    /* Auriu sampanie din logo */
+    --accent-mint: #7ef2d4;    /* Turcoaz menta din logo */
+    --gradient: linear-gradient(135deg, #f5d076 0%, #7ef2d4 100%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* =========================================================
+   1. BANNER OFERTA LUNII
+   ========================================================= */
+.promo-banner {
+    background: var(--gradient);
+    color: #0a0a0c;
+    text-align: center;
+    padding: 10px 15px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    position: relative;
+    z-index: 1001;
+    animation: slideDown 0.8s ease-out;
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-100%); }
+    to { transform: translateY(0); }
+}
+
+/* =========================================================
+   2. MENIU NAVIGARE
+   ========================================================= */
+.navbar {
+    background: rgba(10, 10, 12, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 15px 0;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 45px;
+    width: auto;
+    display: block;
+}
+
+.logo-fallback {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: #fff;
+    text-decoration: none;
+}
+
+.logo-fallback span {
+    font-size: 0.75rem;
+    display: block;
+    letter-spacing: 2px;
+    color: var(--accent-gold);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--accent-mint);
+}
+
+.btn-nav {
+    background: var(--gradient);
+    color: #0a0a0c !important;
+    padding: 10px 22px;
+    border-radius: 50px;
+    transition: transform 0.3s, box-shadow 0.3s !important;
+}
+
+.btn-nav:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(126, 242, 212, 0.3);
+}
+
+/* =========================================================
+   3. SECTIUNEA HERO & FORMULARUL
+   ========================================================= */
+.hero {
+    position: relative;
+    padding: 70px 0 90px;
+    /* MODIFICA AICI: Poza de fundal a paginii */
+    background: url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(10,10,12,0.95) 0%, rgba(10,10,12,0.82) 100%);
+}
+
+.hero-grid {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 14px;
+    background: rgba(245, 208, 118, 0.12);
+    border: 1px solid rgba(245, 208, 118, 0.3);
+    color: var(--accent-gold);
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
+.hero-text h1 {
+    font-size: 3.1rem;
+    margin-bottom: 20px;
+}
+
+.gradient-text {
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    margin-bottom: 25px;
+}
+
+.hero-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-features span {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    color: var(--accent-mint);
+    font-weight: 600;
+}
+
+.form-card {
+    background: rgba(20, 20, 24, 0.92);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    animation: floatCard 6s ease-in-out infinite;
+}
+
+@keyframes floatCard {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-6px); }
+}
+
+.form-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.form-sub {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+.input-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.input-group {
+    margin-bottom: 14px;
+}
+
+.form-card input,
+.form-card select,
+.form-card textarea {
+    width: 100%;
+    padding: 12px 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    color: #fff;
+    font-family: inherit;
+    font-size: 0.95rem;
+    transition: border-color 0.3s, background 0.3s;
+}
+
+.form-card select option {
+    background: #141418;
+    color: #fff;
+}
+
+.form-card input:focus,
+.form-card select:focus,
+.form-card textarea:focus {
+    outline: none;
+    border-color: var(--accent-mint);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-bottom: 18px;
+}
+
+.checkbox-group input {
+    width: auto;
+    margin-top: 4px;
+}
+
+.checkbox-group a {
+    color: var(--accent-gold);
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 15px;
+    background: var(--gradient);
+    border: none;
+    border-radius: 10px;
+    color: #0a0a0c;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(245, 208, 118, 0.35);
+}
+
+/* =========================================================
+   4. CELE 4 SERVICII ZMS
+   ========================================================= */
+.services {
+    padding: 90px 0;
+}
+
+.section-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 60px;
+}
+
+.section-header h2 {
+    font-size: 2.4rem;
+    margin-bottom: 15px;
+}
+
+.section-header p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+.service-card {
+    background: var(--bg-card);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(126, 242, 212, 0.4);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+}
+
+.service-img {
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    transition: transform 0.6s ease;
+}
+
+.service-card:hover .service-img {
+    transform: scale(1.03);
+}
+
+.service-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: rgba(10, 10, 12, 0.85);
+    backdrop-filter: blur(8px);
+    color: var(--accent-gold);
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border: 1px solid rgba(245, 208, 118, 0.3);
+}
+
+.service-body {
+    padding: 30px;
+}
+
+.service-body h3 {
+    font-size: 1.5rem;
+    margin-bottom: 14px;
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.service-body p {
+    color: var(--text-muted);
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.service-link {
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    display: inline-block;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.service-link:hover {
+    color: var(--accent-mint);
+    transform: translateX(5px);
+}
+
+/* =========================================================
+   5. SECTIUNEA DE INCREDERE
+   ========================================================= */
+.why-us {
+    padding: 60px 0 90px;
+}
+
+.why-grid {
+    background: linear-gradient(135deg, rgba(245, 208, 118, 0.08) 0%, rgba(126, 242, 212, 0.08) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.why-content {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.why-content h2 {
+    font-size: 2.2rem;
+    margin-bottom: 18px;
+}
+
+.why-content p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 15px 32px;
+    background: var(--gradient);
+    color: #0a0a0c;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(126, 242, 212, 0.3);
+}
+
+/* =========================================================
+   6. FOOTER & MODALE LEGALE
+   ========================================================= */
+.footer {
+    background: #060608;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 60px 0 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-col h4 {
+    color: var(--accent-gold);
+    font-size: 1rem;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+
+.footer-col p, .legal-list li {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    list-style: none;
+}
+
+.legal-links {
+    list-style: none;
+}
+
+.legal-links li {
+    margin-bottom: 10px;
+}
+
+.legal-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.legal-links a:hover {
+    color: var(--accent-mint);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(5px);
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.modal-content {
+    background-color: var(--bg-card);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    margin: 5% auto;
+    padding: 35px;
+    border-radius: 16px;
+    max-width: 650px;
+    position: relative;
+}
+
+.modal-content h3 {
+    color: var(--accent-gold);
+    margin-bottom: 15px;
+}
+
+.modal-content p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+}
+
+.close {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* =========================================================
+   OPTIMIZARE TELEFOANE SI TABLETE
+   ========================================================= */
+@media (max-width: 968px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+    .hero-text h1 {
+        font-size: 2.3rem;
+    }
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .nav-links a:not(.btn-nav) {
+        display: none;
+    }
+    .input-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    .form-card {
+        padding: 25px 20px;
+        animation: none;
+    }
+    .hero {
+        padding: 40px 0 60px;
+    }
+}
